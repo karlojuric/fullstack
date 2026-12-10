@@ -1,0 +1,70 @@
+<html>
+    <head>
+        <!-- Povezujemo HTML s vanjskim CSS fajlom -->
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+
+        <!-- Glavni container koji drži HOME i GUEST ploču -->
+        <div class="containter">
+            
+            <!-- Blok za HOME tims -->
+            <div class="home">
+                <!-- Naslov iznad rezultata -->
+                <h3>HOME</h3>
+
+                <!-- Prikaz rezultata za HOME -->
+                <h2 id="home-score">0</h2>
+
+                <!-- Red gumba za povećanje rezultata HOME tima -->
+                <div class="button">
+                    <button onclick="plus1('home')">+1</button>
+                    <button onclick="plus2('home')">+2</button>
+                    <button onclick="plus3('home')">+3</button>
+                </div>
+            </div>
+
+            <!-- Blok za GUEST tim -->
+            <div class="guest">
+                <!-- Naslov iznad rezultata -->
+                <h3>GUEST</h3>
+
+                <!-- Prikaz rezultata za GUEST -->
+                <h2 id="guest-score">0</h2>
+
+                <!-- Red gumba za povećanje rezultata GUEST tima -->
+                <div class="button">
+                    <button onclick="plus1('guest')">+1</button>
+                    <button onclick="plus2('guest')">+2</button>
+                    <button onclick="plus3('guest')">+3</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Gumb koji resetira cijelu igru (rezultate, period, faulove) -->
+        <div class="new-game-wrap">
+            <button id="new-game-btn" onclick="newGame()">NEW GAME</button>
+        </div>
+
+        <!-- Dodatni brojači, npr. period i faulovi -->
+        <div class="extra-counters">
+            <!-- Brojač perioda -->
+            <div class="counter-box">
+                <h4>PERIOD</h4>
+                <div id="period">1</div>
+                <button onclick="nextPeriod()">NEXT</button>
+            </div>
+
+            <!-- Brojač faulova -->
+            <div class="counter-box">
+                <h4>FOULS</h4>
+                <div id="fouls">0</div>
+                <button onclick="addFoul()">+1</button>
+            </div>
+        </div>
+
+        <!-- Povezujemo JavaScript datoteku s logikom za score -->
+        <script src="index.js"></script>
+    </body>
+</html>

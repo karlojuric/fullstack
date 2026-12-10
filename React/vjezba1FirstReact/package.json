@@ -1,0 +1,24 @@
+{
+  "name": "first-react",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.0.0-rc-df783f9ea1-20240708",
+    "react-dom": "^19.0.0-rc-df783f9ea1-20240708",
+    "vite": "^7.3.1",
+    "@electric-sql/pglite": "^0.2.17"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.4"
+  },
+  "author": "",
+  "license": "ISC"
+}

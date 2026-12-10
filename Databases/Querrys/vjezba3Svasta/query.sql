@@ -1,0 +1,2 @@
+DELETE FROM cars 
+WHERE sold IS TRUE;

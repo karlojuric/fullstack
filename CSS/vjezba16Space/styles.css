@@ -1,0 +1,43 @@
+body{
+    margin: 0;
+    color:#49586D;
+    text-align: center;
+    font-family: "Griffy", system-ui ;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+.btn{
+
+    font-family: inherit;
+    font-weight: 400;
+    padding: 6px 12px;
+    background-color: #49586D;
+    border: 2px solid rgb(5, 4, 2);
+}
+
+@font-face {
+    font-family: "TheGodfather-v2";
+    src: url("TheGodfather-v2.ttf");
+}
+h2{
+    font-family: "TheGodFather-v2";
+}
+.underline_explo{
+    border-bottom: 4px solid #49586D ;
+}
+#logo{
+    width: 40px;
+}
+#hero{
+    background-image: url("images/galaxy-3468_512.gif");
+    background-size: cover;
+    padding: 10px 0 40px 0;
+}
+h3{
+    text-shadow: 2px -1px 3px rgb(203, 33, 33);
+    font-size: 40px;
+}
+#title{
+     text-shadow: 2px -1px 3px rgb(203, 33, 33);
+}

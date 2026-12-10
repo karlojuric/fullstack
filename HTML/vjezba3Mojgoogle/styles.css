@@ -1,0 +1,51 @@
+body {
+    /* Centriranje sadržaja okomito i vodoravno */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centriranje po glavnoj (okomitoj) osi */
+    align-items: center; /* Centriranje po poprečnoj (vodoravnoj) osi */
+    
+    /* Osigurava da stranica zauzima cijeli zaslon */
+    height: 100vh; /* Postavlja visinu tijela na 100% visine prozora preglednika */
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+}
+
+img {
+    /* Podešavanje veličine Google logotipa */
+    width: 272px; 
+    height: auto;
+    margin-bottom: 25px; /* Razmak ispod logotipa */
+}
+
+input {
+    /* Stiliziranje trake za pretraživanje */
+    width: 584px;
+    padding: 10px 15px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px; /* Zaobljeni kutovi */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 25px; /* Razmak ispod trake za pretraživanje */
+    font-size: 16px;
+}
+
+/* Stiliziranje gumbova */
+button {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    font-size: 14px;
+    margin: 11px 4px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    /* Efekt lebdenja (hover) mišem */
+    box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+    background-color: #f8f9fa;
+    border: 1px solid #dadce0;
+    color: #202124;
+}

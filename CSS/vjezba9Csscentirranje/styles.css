@@ -1,0 +1,15 @@
+.slika{
+    width: 200px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.main{
+    margin-top: 100px;
+}
+
+.search{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}

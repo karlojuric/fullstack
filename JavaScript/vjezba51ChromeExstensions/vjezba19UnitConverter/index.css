@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* centriraj cijelu karticu u prozoru */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f3f4f6;
+}
+
+/* glavni container */
+.converter {
+    width: 420px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+    background: #f9fafb;
+}
+
+/* gornji ljubičasti dio */
+.hero {
+    background: #5b21ff;
+    color: white;
+    text-align: center;
+    padding: 32px 24px 28px;
+}
+
+.hero h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+/* broj u bijelom kvadratu */
+.input-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+#input-number {
+    width: 120px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    padding: 10px 0;
+    border-radius: 8px;
+    border: 2px solid #7c3aed;
+    background: #5b21ff;
+    color: white;
+}
+
+/* gumb Convert */
+#convert-btn {
+    margin-top: 4px;
+    padding: 8px 24px;
+    border-radius: 8px;
+    border: none;
+    background: #f9fafb;
+    color: #1f2933;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* donji dio s karticama */
+.results {
+    padding: 24px 24px 28px;
+    background: #f3f4f6;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 16px 18px;
+    text-align: center;
+}
+
+.card h2 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #111827;
+}
+
+.card p {
+    font-size: 13px;
+    color: #4b5563;
+}

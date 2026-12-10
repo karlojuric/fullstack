@@ -1,0 +1,138 @@
+/* Osnovni stil za cijelu stranicu:
+   uklanja marginu i postavlja tamno plavu pozadinu + osnovni font */
+body {
+    margin: 0;
+    background-color: #1b244a;          /* tamno plava pozadina */
+    font-family: system-ui, sans-serif;
+}
+
+/* Glavni container u kojem su HOME i GUEST blokovi:
+   centriran, fiksne širine, koristi flex za raspored dva panela u redu */
+.containter {
+    margin: 40px auto;
+    width: 600px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+/* Stil za HOME i GUEST blokove:
+   slaže sadržaj (naslov, broj, gumbe) vertikalno i centrira ih */
+.home,
+.guest {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Stil za naslove HOME i GUEST:
+   bijeli, veliki tekst s malo razmaka ispod */
+.home h3,
+.guest h3 {
+    color: #ffffff;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* Stil za broj rezultata (display) za HOME i GUEST:
+   digitalni font, velika crvena brojka na crnoj pločici */
+#home-score,
+#guest-score {
+    font-family: 'Digital', 'DS-Digital', monospace;
+    font-size: 80px;
+    color: #f94f6d;
+    background-color: #080001;
+    padding: 20px 40px;
+    border-radius: 5px;
+    text-align: center;
+    min-width: 120px;
+    margin-bottom: 15px;
+    margin-top: 0;
+}
+
+/* Stil za gumbe +1 +2 +3 ispod rezultata:
+   prozirna pozadina, svijetli obrub, malo razmaka između */
+.home button,
+.guest button {
+    background-color: transparent;
+    color: #9aabd8;
+    border: 2px solid #9aabd8;
+    border-radius: 5px;
+    padding: 8px 14px;
+    margin: 0 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Container koji drži gumbe u jednom redu i centrirane */
+.button {
+    display: flex;
+    justify-content: center;
+}
+
+/* Omotač za NEW GAME gumb – centriranje ispod score panela */
+.new-game-wrap {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Stil za NEW GAME gumb */
+#new-game-btn {
+    background-color: transparent;
+    color: #9aabd8;
+    border: 2px solid #9aabd8;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Klasa koja vizualno naglašava lidera (tim u vodstvu) */
+.leader {
+    box-shadow: 0 0 15px #f94f6d;
+    border: 2px solid #f94f6d;
+}
+
+/* Container za dodatne brojače (period, fouls…):
+   stavlja ih u red i centrira ispod table */
+.extra-counters {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    color: #ffffff;
+}
+
+/* Pojedina kutija za dodatni brojač (npr. period ili fouls) */
+.counter-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Naslov dodatnog brojača (PERIOD, FOULS…) */
+.counter-box h4 {
+    margin-bottom: 8px;
+}
+
+/* Prikaz vrijednosti dodatnog brojača:
+   manji display u istom stilu kao glavni rezultat */
+.counter-box div {
+    font-size: 32px;
+    background-color: #080001;
+    color: #f94f6d;
+    padding: 8px 20px;
+    border-radius: 5px;
+    margin-bottom: 8px;
+}
+
+/* Gumb za promjenu dodatnog brojača (NEXT, +1…) */
+.counter-box button {
+    background-color: transparent;
+    color: #9aabd8;
+    border: 2px solid #9aabd8;
+    border-radius: 5px;
+    padding: 5px 12px;
+    cursor: pointer;
+}

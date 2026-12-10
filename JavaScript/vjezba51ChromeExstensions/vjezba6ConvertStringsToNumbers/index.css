@@ -1,0 +1,74 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* centriraj kalkulator na stranici */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eeeeee;
+}
+
+/* glavni “card” */
+main {
+    background: #4fd1b8;          /* tirkizna pozadina */
+    padding: 30px 40px;
+    border-radius: 16px;
+    border: 4px solid #004b7a;    /* tamno plavi rub */
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+/* naslov */
+h1 {
+    color: #004b7a;
+    margin-bottom: 20px;
+}
+
+/* label + input u koloni */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: 600;
+    color: #004b7a;
+    text-align: left;
+}
+
+/* input polja */
+input[type="number"] {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 3px solid #004b7a;
+    outline: none;
+    font-size: 16px;
+}
+
+/* gumb */
+#btn-add {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 3px solid #004b7a;
+    background: #f7f8fb;
+    color: #004b7a;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* rezultat ispod gumba */
+#result {
+    margin-top: 10px;
+    color: #004b7a;
+    font-weight: 700;
+}

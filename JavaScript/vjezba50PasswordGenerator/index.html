@@ -1,0 +1,50 @@
+<!DOCTYPE html> <!-- Deklaracija tipa dokumenta (HTML5) -->
+<html>
+<head>
+    <!-- Postavke enkodiranja i naslov taba -->
+    <meta charset="UTF-8">
+    <title>Password generator</title>
+    <!-- Povezivanje vanjskog CSS-a -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Glavni container aplikacije -->
+    <main class="wrapper">
+        <!-- Naslov i naglašeni dio teksta -->
+        <h1>Generate a <span class="accent">random password</span></h1>
+        <!-- Kratki opis aplikacije -->
+        <p>Never use an insecure password again</p>
+
+        <!-- Label i input za duljinu lozinke -->
+        <label for="length-input">Password length:</label>
+        <input id="length-input" type="number" min="4" max="32" value="16">
+        
+        <!-- Opcije uključivanja brojeva i simbola -->
+        <div class="options">
+            <label>
+                <input type="checkbox" id="include-numbers" checked>
+                Include numbers
+            </label>
+            <label>
+                <input type="checkbox" id="include-symbols" checked>
+                Include symbols
+            </label>
+        </div>
+
+        <!-- Gumb za generiranje lozinki -->
+        <button id="generate-btn">Generate password</button>
+
+        <!-- Crta koja vizualno razdvaja sadržaj -->
+        <hr class="separator">
+
+        <!-- Mjesto gdje se prikazuju dvije generirane lozinke -->
+        <section class="passwords">
+            <div id="password-one" class="password-box"></div>
+            <div id="password-two" class="password-box"></div>
+        </section>
+    </main>
+
+    <!-- Povezivanje JavaScript logike -->
+    <script src="index.js"></script>
+</body>
+</html>

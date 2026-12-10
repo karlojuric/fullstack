@@ -1,0 +1,17 @@
+body {
+  background: whitesmoke;
+  color: whitesmoke;
+  font-family: 'Rammetto One', cursive;
+}
+
+.ad {
+  background: #35654d;
+  border: 5px solid #A3BC71;
+  text-align: center;
+}
+.cta{
+  color: rgb(158, 39, 227);
+  border: 2px solid  #A3BC71;
+  padding: 5px 10px;
+  background:  rgb(117, 60, 60);
+}
